@@ -322,4 +322,5 @@ function onBatch(state: BotState, batch: Batch): OrderInput[] {
   return orders.slice(0, maxOrders);
 }
 
+// Entry point.
 await runBot({ onBatch });
