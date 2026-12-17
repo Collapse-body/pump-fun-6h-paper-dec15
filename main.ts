@@ -1,4 +1,4 @@
-// Bot state containers, snake_case market accessors, and position valuation helpers.
+// Pump.fun Dec15 momentum bot: state containers, snake_case market accessors, valuation helpers.
 import { runBot, type Batch, type BotState, type OrderInput, type Pubkey } from "./vendor/makefun-bot.ts";
 
 type CurveRecord = {
